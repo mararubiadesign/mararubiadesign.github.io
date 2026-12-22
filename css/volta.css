@@ -1,0 +1,53 @@
+/* Landing page da marca Volta. Tudo fica dentro de .vl */
+@font-face{font-family:"Familjen Grotesk";src:url(../fonts/familjen-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
+.vl{--vidro:#1C4A33;--claro:#F1F3EC;--laranja:#F0642F;--kraft:#C79A66;background:var(--claro);color:#14281D;font:18px/1.55 "Familjen Grotesk",sans-serif;--m:clamp(18px,5vw,80px)}
+.vl h1,.vl h2,.vl h3{font-family:"Familjen Grotesk",sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1}
+.vl h2{font-size:clamp(34px,5vw,68px)}
+.vl h3{font-size:26px;letter-spacing:-.015em}
+.vl .aviso{background:#14281D;color:#fff;padding:10px var(--m);font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}
+.vl .aviso a{padding:4px 0}
+.vl .barra{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px var(--m);background:var(--vidro);color:#fff}
+.vl .barra b{font-size:32px;letter-spacing:-.04em}
+.vl .barra ul{display:flex;gap:28px;align-items:center}
+.vl .barra li a{text-decoration:none;padding:10px 0;display:block}
+.vl .bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:26px;background:var(--laranja);color:#14281D;font:700 18px/1.2 "Familjen Grotesk",sans-serif;text-decoration:none;cursor:pointer}
+.vl .bt:hover{background:#ff8152}
+.vl .hero{background:var(--vidro);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 40px;align-items:end;padding:clamp(28px,4vw,56px) var(--m) 0}
+.vl .hero>div{align-self:center;padding-bottom:clamp(32px,5vw,72px)}
+.vl .hero h1{font-size:clamp(50px,8vw,124px);line-height:.92}
+.vl .hero p{font-size:clamp(19px,1.7vw,23px);max-width:480px;margin:24px 0 30px}
+.vl .hero img{width:100%;margin-bottom:-22px}
+.vl section{padding:clamp(60px,8vw,120px) var(--m)}
+.vl .como{background:var(--kraft)}
+.vl .como ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(20px,4vw,64px);counter-reset:v;margin-top:clamp(32px,4vw,60px)}
+.vl .como li{counter-increment:v}
+.vl .como li::before{content:counter(v);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#14281D;color:#fff;font-weight:700;font-size:26px;margin-bottom:20px}
+.vl .como h3{margin-bottom:8px}
+.vl .itens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);margin-top:clamp(32px,4vw,60px)}
+.vl .itens li{display:flex;flex-direction:column}
+.vl .itens img{background:#D7E0CF;padding:28px 20px 0;width:100%;margin-bottom:18px}
+.vl .itens p{flex:1;margin:6px 0 14px}
+.vl .itens .linha{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.vl .itens .linha b{font-size:22px}
+.vl .itens button{min-height:46px;padding:0 20px;border-radius:23px;border:2px solid var(--vidro);background:none;color:var(--vidro);font:700 17px/1.2 "Familjen Grotesk",sans-serif;cursor:pointer}
+.vl .itens button[aria-pressed=true]{background:var(--vidro);color:#fff}
+.vl .kit{margin-top:36px;padding:20px 24px;background:#fff;display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:center;font-size:20px}
+.vl .porque{background:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px clamp(32px,6vw,100px)}
+.vl .porque li{padding:24px 0;border-top:2px solid var(--vidro)}
+.vl .porque li p{margin-top:6px}
+.vl .duvidas details{border-top:2px solid var(--vidro);padding:6px 0}
+.vl .duvidas details:last-child{border-bottom:2px solid var(--vidro)}
+.vl .duvidas summary{cursor:pointer;font-weight:700;font-size:21px;padding:14px 0}
+.vl .duvidas details p{max-width:640px;padding-bottom:18px}
+.vl .duvidas h2{margin-bottom:36px}
+.vl .fim{background:var(--laranja);text-align:left}
+.vl .fim h2{font-size:clamp(44px,8vw,124px);margin-bottom:30px;line-height:.94}
+.vl .fim .bt{background:#14281D;color:#fff}
+.vl footer{background:#14281D;color:#dfe7da;padding:28px var(--m);font-size:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px}
+@media(max-width:820px){
+ .vl .hero,.vl .porque{grid-template-columns:minmax(0,1fr)}
+ .vl .hero>div{padding-bottom:0}
+ .vl .como ol,.vl .itens{grid-template-columns:minmax(0,1fr)}
+ .vl .barra li:not(:last-child){display:none}
+ .vl .itens li{border-top:2px solid var(--vidro);padding-top:18px}
+}

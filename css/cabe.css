@@ -1,0 +1,35 @@
+/* Protótipo do aplicativo Cabe */
+.cb{flex:none;width:330px;height:697px;max-width:100%;background:#fff;color:#1E1B2E;border-radius:46px;border:9px solid #1E1B2E;overflow:hidden;display:flex;flex-direction:column;font:15px/1.4 Onest,sans-serif;font-variant-numeric:tabular-nums}
+.cb .tela{flex:1;overflow-y:auto;padding:8px 18px 12px;display:flex;flex-direction:column;gap:11px}
+.cb h3{font:650 18px/1.2 Onest,sans-serif;letter-spacing:0}
+.cb .valor{font-size:36px;font-weight:700;line-height:1.05;letter-spacing:-.02em}
+.cb p+p{margin:0}
+.cb .caixa{flex:none;height:232px;border:2px solid #1E1B2E;border-radius:20px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#F5F2FF}
+.cb .caixa div{display:flex;justify-content:space-between;align-items:center;padding:0 14px;font-size:12.5px;line-height:1;font-weight:600;overflow:hidden;transition:height .4s cubic-bezier(.2,.8,.3,1)}
+.cb .caixa .livre{flex:1;justify-content:center;color:#5b5478;font-weight:500}
+.cb .caixa .nova{background:repeating-linear-gradient(-45deg,#FF7A2F 0 9px,#ff9355 9px 18px);color:#1E1B2E}
+.cb button{font:600 15px/1.2 Onest,sans-serif;color:inherit;border:0;background:#EDE8FF;min-height:46px;border-radius:23px;padding:0 16px;cursor:pointer}
+.cb button:focus-visible,.cb input:focus-visible{outline:3px solid #4A3AA8;outline-offset:2px}
+.cb .principal{background:#FF7A2F;min-height:48px;margin-top:auto;font-size:15px}
+.cb .passos{display:flex;align-items:center;justify-content:space-between;background:#EDE8FF;border-radius:23px;font-weight:600}
+.cb .passos button{width:48px;font-size:22px;padding:0;background:#C9BDF7}
+.cb label{display:block;color:#5b5478}
+.cb .campo-valor{display:flex;align-items:baseline;gap:8px;border-bottom:2px solid #1E1B2E;font-size:22px;font-weight:700}
+.cb .campo-valor input{font:700 32px/1.2 Onest,sans-serif;color:inherit;border:0;width:100%;background:none;padding:4px 0;border-radius:0}
+.cb .resposta{border-radius:18px;padding:14px 16px;background:#C9BDF7}
+.cb .resposta b{display:block;font-size:20px}
+.cb .resposta.nao{background:#1E1B2E;color:#fff}
+.cb .fichas{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cb .fichas button[aria-pressed=true]{background:#1E1B2E;color:#fff}
+.cb .lista{margin:0;max-width:none}
+.cb .lista li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #E4DEFA;font-weight:600}
+.cb .lista i{width:34px;height:34px;border-radius:10px;flex:none}
+.cb .lista span{flex:1}
+.cb .estado{display:flex;justify-content:space-between;align-items:center;padding:12px 24px 6px;font-size:13px;font-weight:650}
+.cb .estado svg{display:block}
+.cb .lista small{display:block;font-weight:400;font-size:13px;color:#5b5478}
+.cb .abas{display:grid;grid-template-columns:repeat(3,1fr);background:#F5F2FF;padding:7px 8px 8px}
+.cb .barra-inicio{width:110px;height:4px;border-radius:2px;background:#1E1B2E;margin:0 auto;}
+.cb .pe{background:#F5F2FF;padding:0 0 8px}
+.cb .abas button{background:none}
+.cb .abas button[aria-current=true]{background:#1E1B2E;color:#fff}
