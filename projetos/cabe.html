@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabe, UX/UI Design | Mara Rúbia</title>
+<meta name="description" content="Projeto de estudo de UX/UI: aplicativo de organização financeira pessoal, dos wireframes ao protótipo navegável.">
+<meta name="author" content="Mara Rúbia">
+<meta name="theme-color" content="#A3193A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Cabe, UX/UI Design | Mara Rúbia">
+<meta property="og:description" content="Projeto de estudo de UX/UI: aplicativo de organização financeira pessoal, dos wireframes ao protótipo navegável.">
+<meta property="og:image" content="https://mararubiadesign.github.io/img/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/cabe.css">
+</head>
+<body class="caso cabe">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="capa">
+<header class="topo">
+  <a class="nome" href="../index.html">Mara Rúbia</a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="../index.html#projetos">Projetos</a></li>
+    <li><a href="../index.html#sobre">Sobre</a></li>
+    <li><a href="../index.html#processo">Processo</a></li>
+    <li><a href="../index.html#contato">Contato</a></li>
+  </ul></nav>
+</header>
+<div class="titulo" id="conteudo"><h1>Cabe</h1><p>Aplicativo de organização financeira pessoal que ajuda a decidir se uma compra cabe no mês.</p></div>
+<img src="../img/cabe-capa.webp" width="1800" height="900" alt="Três telas do aplicativo Cabe sobre fundo lilás" fetchpriority="high">
+</div>
+<main>
+<dl class="ficha"><div><dt>Tipo</dt><dd>Projeto de estudo</dd></div><div><dt>Área</dt><dd>UX/UI Design</dd></div><div><dt>Entregas</dt><dd>Problema, perfil, arquitetura, wireframes, telas e protótipo</dd></div></dl>
+<section class="bloco"><h2>O problema</h2><div class="corpo"><p>Aplicativos de finanças costumam mostrar o que já foi gasto. Na hora de comprar, ainda é difícil saber quanto sobra e se uma parcela vai pesar nos próximos meses.</p><p><strong>Objetivo:</strong> mostrar em poucos segundos quanto espaço ainda existe no mês e como uma compra muda esse espaço.</p></div></section><section class="bloco"><h2>Para quem</h2><div class="corpo"><p>Luana, 24 anos, auxiliar administrativa. Recebe um salário fixo, divide as contas de casa e compra parcelado. Já tentou planilha e desistiu na segunda semana porque dava trabalho atualizar.</p><p>Ela precisa de poucas categorias, poucos toques e uma resposta clara, sem termos de banco.</p><p><small>Luana é uma proto-persona: um perfil criado a partir de hipóteses, ainda sem entrevistas.</small></p></div></section><section class="bloco"><h2>Arquitetura da informação</h2><div class="corpo"><p>São três áreas. A função principal fica no centro do menu.</p><ul class="mapa"><li><b>Mês</b><ul><li>Valor livre</li><li>Caixa do mês</li><li>Lançar gasto</li></ul></li><li><b>Cabe?</b><ul><li>Valor da compra</li><li>Parcelas</li><li>Resposta em uma frase</li></ul></li><li><b>Gastos</b><ul><li>Total ocupado</li><li>Lista por categoria</li><li>Lançar gasto</li></ul></li></ul></div></section><section class="lateral"><div class="trilho" tabindex="0" role="group" aria-label="Telas, role para o lado"><figure><img src="../img/cabe-wire-mes.webp" width="390" height="824" alt="Wireframe da tela Mês" loading="lazy"><figcaption>Mês</figcaption></figure><figure><img src="../img/cabe-wire-cabe.webp" width="390" height="824" alt="Wireframe da tela Cabe?" loading="lazy"><figcaption>Cabe?</figcaption></figure><figure><img src="../img/cabe-wire-lancar.webp" width="390" height="824" alt="Wireframe da tela Lançar gasto" loading="lazy"><figcaption>Lançar gasto</figcaption></figure><figure><img src="../img/cabe-wire-gastos.webp" width="390" height="824" alt="Wireframe da tela Gastos" loading="lazy"><figcaption>Gastos</figcaption></figure></div></section><section class="bloco"><h2>Dos wireframes às telas</h2><div class="corpo"><p>Nos rascunhos sem cor, o foco foi a ordem das informações. O mês é representado por uma caixa: os gastos são blocos e o espaço vazio é o valor que ainda pode ser usado.</p><p>Na versão final, cada categoria recebeu uma cor. O laranja destaca os botões e a compra que está sendo simulada.</p></div></section><div class="trilho" tabindex="0" role="group" aria-label="Telas, role para o lado"><figure><img src="../img/cabe-tela-mes.webp" width="794" height="1675" alt="Tela Mês com 1.090 reais livres" loading="lazy"><figcaption>Mês</figcaption></figure><figure><img src="../img/cabe-tela-cabe.webp" width="794" height="1675" alt="Tela Cabe? com a resposta Cabe com folga" loading="lazy"><figcaption>Cabe?</figcaption></figure><figure><img src="../img/cabe-tela-lancar.webp" width="794" height="1675" alt="Tela Lançar gasto com quatro categorias" loading="lazy"><figcaption>Lançar gasto</figcaption></figure><figure><img src="../img/cabe-tela-gastos.webp" width="794" height="1675" alt="Tela Gastos do mês com a lista por categoria" loading="lazy"><figcaption>Gastos</figcaption></figure></div><section class="proto"><div><h2>Protótipo</h2><p>Versão navegável, com valores de exemplo.</p><ul><li>Em “Cabe?”, troque o valor para 4000 e veja a resposta mudar.</li><li>Aumente as parcelas até a compra caber.</li><li>Lance um gasto e volte ao mês para ver a caixa encher.</li></ul></div><div class="cb" id="prototipo-cabe" role="group" aria-label="Protótipo do aplicativo Cabe"></div></section><section class="bloco"><h2>Decisões de interface</h2><div class="corpo"><ul class="decisoes"><li><h3>Caixa do mês</h3><p>Mostra ao mesmo tempo o que foi gasto e o que sobra, sem precisar de gráfico com legenda.</p></li><li><h3>Resposta em texto</h3><p>O resultado aparece em uma frase simples, com o valor logo abaixo.</p></li><li><h3>Quatro categorias</h3><p>Poucas opções deixam o lançamento mais rápido.</p></li><li><h3>Acessibilidade</h3><p>As informações não dependem só da cor: blocos e resultados também têm texto.</p></li></ul></div></section><section class="bloco"><h2>Próximos passos</h2><div class="corpo"><p>Testar o protótipo com usuários e desenhar a visualização dos meses seguintes para compras parceladas.</p></div></section>
+</main>
+<a class="proximo" href="polpa.html">Próximo projeto<b>Polpa</b></a>
+<footer class="contato" id="contato">
+  <h2>Contato</h2>
+  <p>Estou em busca da minha primeira oportunidade como designer júnior. Fale comigo por e-mail ou WhatsApp.</p>
+  <div class="vias">
+    <div>E-mail<b>mararubia334455@gmail.com</b>
+      <div class="acoes"><a class="botao" href="mailto:mararubia334455@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio">Enviar e-mail</a><button class="botao" type="button" data-copiar="mararubia334455@gmail.com">Copiar e-mail</button></div></div>
+    <div>Telefone e WhatsApp<b>+55 81 99597-4041</b>
+      <div class="acoes"><a class="botao" href="https://wa.me/5581995974041?text=Ol%C3%A1%2C%20Mara!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Conversar pelo WhatsApp</a></div></div>
+  </div>
+  <div class="rodape"><span>© 2026 Mara Rúbia. Todos os direitos reservados.</span><span>Projetos de estudo</span></div>
+</footer>
+<script src="../js/site.js" defer></script><script src="../js/cabe.js" defer></script>
+</body>
+</html>
